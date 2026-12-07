@@ -57,6 +57,7 @@
   <name xml:lang="tr">KColorChooser</name>
   <name xml:lang="ug">KColorChooser رەڭ تاللىغۇچ</name>
   <name xml:lang="uk">KColorChooser</name>
+  <name xml:lang="uz">KColorChooser</name>
   <name xml:lang="vi">KColorChooser</name>
   <name xml:lang="zh-CN">KColorChooser 颜色选择工具</name>
   <name xml:lang="zh-TW">KColorChooser</name>
@@ -110,6 +111,7 @@
   <summary xml:lang="tr">Renk seçici ve palet düzenleyici</summary>
   <summary xml:lang="ug">رەڭ تاللىغۇچ ۋە رەڭ تاختا تەھرىرلىگۈچ</summary>
   <summary xml:lang="uk">Засіб вибору кольорів та редактор палітр</summary>
+  <summary xml:lang="uz">Rang tanlagiç va palitra muharriri</summary>
   <summary xml:lang="vi">Trình chọn màu và sửa bảng màu</summary>
   <summary xml:lang="zh-CN">颜色选择器和色板编辑器</summary>
   <summary xml:lang="zh-TW">顏色選取器及調色盤編輯器</summary>
@@ -166,6 +168,7 @@
     <p xml:lang="sv">Färgväljaren är ett färgpalettverktyg, använt för att blanda färger och skapa egna färgpaletter. Genom att använda pipetten kan den hämta färgen på vilken bildpunkt som helst på skärmen. Ett antal vanliga färgpaletter är inkluderade, såsom de standardiserade webbfärgerna och Oxygens färgschema.</p>
     <p xml:lang="tr">KColorChooser, renkleri karıştırmak ve özel renk paletleri oluşturmak için kullanılan bir renk paleti aracıdır. Damlacığı kullanarak, ekrandaki herhangi bir pikselin rengini alabilir. Birkaç yaygın renk paleti içerilmiştir; örneğin standart Web renkleri ve Oksijen renk şeması.</p>
     <p xml:lang="uk">KColorChooser — інструмент для роботи з палітрами, яким можна скористатися для змішування кольорів і створення нетипових палітр кольорів. За допомогою піпетки програма може отримувати колір з будь-якого пікселя екрана. До складу пакунка включено декілька типових палітр, зокрема стандартні кольори інтернету та кольори теми Oxygen.</p>
+    <p xml:lang="uz">KColorChooser — ranglarni aralaştiriş va maxsus rang palitralarini yaratiş uçun işlatiladigan rang palitrasi vositasi. Pipetka yordamida ekrandagi istalgan piksel rangini oliş mumkin. Standart veb-ranglar va Oxygen rang sxemasi kabi bir qator keng tarqalgan rang palitralari kiritilgan.</p>
     <p xml:lang="vi">KColorChooser là một công cụ bảng màu, dùng để trộn màu và tạo các bảng màu riêng. Sử dụng trình thả, nó có thể lấy được màu của bất kì điểm ảnh nào trên màn hình. Chương trình đã bao gồm một số bảng màu thông dụng, chẳng hạn như các màu web tiêu chuẩn và quy hoạch màu Oxygen.</p>
     <p xml:lang="zh-CN">KColorChooser 是一款色板工具，用于混合颜色和创建自定义颜色。它的滴管工具能获取屏幕上的任何像素的颜色。它包含了一些常用色板，例如标准网络安全颜色和 Oxygen 配色等色板。</p>
     <p xml:lang="zh-TW">KColorChooser 是一個調色盤工具，用於混合顏色與建立自訂的色彩調色盤。使用滴管工具，它可以擷取畫面上任何一個像素的顏色。其包含了許多常見的調色盤，如標準的網路色彩與 Oxygen 配色方案。</p>
